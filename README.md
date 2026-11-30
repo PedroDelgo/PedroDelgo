@@ -1,104 +1,175 @@
-<div align="center">
-  <img src="./assets/banner.png" alt="PedroDelgo — Desenvolvedor Full Stack" width="100%" />
-  <br/>
-  <a href="https://pddigitallab.vercel.app"><img src="https://img.shields.io/badge/Portfolio-84265F?style=flat-square&logo=vercel&logoColor=white" alt="Portfólio" /></a>
-  <a href="https://www.linkedin.com/in/pedrodelgo/"><img src="https://img.shields.io/badge/LinkedIn-84265F?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:pedrodelg.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-84265F?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
-</div>
 
-## Sobre mim
+# Hey, I'm PedroDelgo! ✳
+
+**Software Developer · Creative Developer · Full Stack**
+
+Turning ideas into digital experiences.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-242424?style=flat-square&logo=vercel&logoColor=white)](https://pddigitallab.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrodelgo/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:pedrodelg.dev@gmail.com)
+
+## ✳ A little about me
 
 <table>
 <tr>
-<td width="60%" valign="top">
-<strong>Desenvolvimento de software com um olhar para design.</strong>
-<p>Sou desenvolvedor Full Stack de Brasília, com experiência em aplicações web, interfaces responsivas, APIs REST e produtos digitais. Gosto de unir engenharia, criatividade e atenção aos detalhes para construir experiências que façam sentido para quem as utiliza.</p>
-<sub>Brasília, Brasil · Ciência da Computação — CEUB (conclusão prevista em 2026)</sub>
+<td width="62%" valign="top">
+
+Sou desenvolvedor de software de Brasília, apaixonado pela combinação entre **tecnologia, design e criatividade**.
+
+- Desenvolvedor Front-end & Full Stack.
+- Concluindo Ciência da Computação no CEUB.
+- Explorando animações, interfaces e experiências interativas.
+- Desenvolvendo produtos e projetos autorais.
+- Experimentando novas tecnologias e ferramentas de IA.
+- Fã de jogos, JoJo e coisas visualmente interessantes.
+
+Acredito que software não precisa apenas funcionar. Ele também pode transmitir personalidade.
+
 </td>
-<td width="40%" valign="top">
-<strong>O que me interessa</strong>
-<ul>
-<li>UI/UX e design de interfaces</li>
-<li>Creative coding e motion design</li>
-<li>Desenvolvimento web e mobile</li>
-<li>Produtos autorais e IA aplicada</li>
-</ul>
-</td>
-</tr>
-</table>
+<td width="38%" align="center">
 
-## Experiência profissional
+<br>
 
-### Vicax — Desenvolvedor de Software Júnior
-<sub>2025–2026 · Desenvolvimento Full Stack</sub>
+### `pedro.config`
 
-- Desenvolvimento e manutenção de aplicações web e PWAs com **Svelte e TypeScript**.
-- Implementação de APIs REST e funcionalidades back-end com **NestJS, Prisma e PostgreSQL**.
-- Construção de painéis administrativos, dashboards, filtros, exportações e funcionalidades mobile.
-- Colaboração com equipes e stakeholders em planejamento, evolução de funcionalidades e entregas de software.
+<pre>
+{
+  creativity: true,
+  curiosity: Infinity,
+  coffee: optional,
+  bugs: unexpected,
+  sideProjects: many
+}
+</pre>
 
-### NOVACAP — Estagiário de TI
-<sub>2024–2025 · Infraestrutura e suporte</sub>
+**Always building something.**
 
-- Gerenciamento e configuração de máquinas virtuais com **Proxmox**.
-- Suporte técnico, manutenção de ambientes de TI e documentação de processos.
+<br>
 
-**Experiência acadêmica:** Monitoria de React (2024) · Projeto de Inclusão Digital (2023) — CEUB.
+<!-- Substituir este bloco pela futura arte:
+<img src="./assets/about-me.gif" width="100%" alt="Creative developer artwork"/>
+-->
 
-[Conheça minha trajetória no LinkedIn ↗](https://www.linkedin.com/in/pedrodelgo/)
-
-## Projetos em destaque
-
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<a href="https://vemcomigo.vercel.app"><img src="./assets/projects/vem-comigo.svg" width="100%" alt="Vem Comigo" /></a><br/>
-<b>Vem Comigo</b> — Portal de convivência ética e prevenção ao bullying.<br/>
-<code>React</code> <code>TypeScript</code> <code>Tailwind</code><br/>
-<a href="https://vemcomigo.vercel.app">Explorar projeto ↗</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/PedroDelgo/matchmaking"><img src="./assets/projects/matchmaking.svg" width="100%" alt="Matchmaking" /></a><br/>
-<b>Matchmaking</b> — Crie torneios, organize chaveamentos e compita com amigos.<br/>
-<code>React Native</code> <code>Expo</code> <code>TypeScript</code><br/>
-<a href="https://github.com/PedroDelgo/matchmaking">Acessar repositório ↗</a> · <sub>Em desenvolvimento</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://pddigitallab.vercel.app"><img src="./assets/projects/digital-lab.svg" width="100%" alt="Digital Lab" /></a><br/>
-<b>Digital Lab</b> — Meu laboratório de design, animações e experiências web.<br/>
-<code>React</code> <code>GSAP</code> <code>WebGL</code><br/>
-<a href="https://pddigitallab.vercel.app">Explorar portfólio ↗</a>
-</td>
-<td width="50%" valign="top">
-<img src="./assets/projects/flowboard.svg" width="100%" alt="FlowBoard" /><br/>
-<b>FlowBoard</b> — Plataforma Full Stack para projetos, tarefas e produtividade.<br/>
-<code>Next.js</code> <code>PostgreSQL</code> <code>Prisma</code><br/>
-<sub>Em desenvolvimento</sub>
 </td>
 </tr>
 </table>
 
-## Tecnologias & ferramentas
+## ⌘ My toolbox
 
-**Front-end**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)
+<table>
+<tr>
+<td><b>Front-end</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,angular,tailwind&theme=dark" alt="Frontend"/>
+</td>
+</tr>
+<tr>
+<td><b>Back-end</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,java,spring,postgres,prisma&theme=dark" alt="Backend"/>
+</td>
+</tr>
+<tr>
+<td><b>Workflow</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,docker,figma,vercel,postman,vscode&theme=dark" alt="Tools"/>
+</td>
+</tr>
+</table>
 
-**Back-end & dados**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Go](https://img.shields.io/badge/Go-007D9C?style=flat-square&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java-A84E00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+## ↗ Things I'm building
 
-**Mobile**  
-![React Native](https://img.shields.io/badge/React_Native-087EA4?style=flat-square&logo=react&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-222222?style=flat-square&logo=expo&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Ferramentas**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-A259FF?style=flat-square&logo=figma&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-E65B25?style=flat-square&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+### 🟣 Vem Comigo
 
+Portal institucional voltado à convivência ética e à prevenção do bullying.
+
+`React` `TypeScript` `Tailwind`
+
+[Explore the project ↗](https://vemcomigo.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🟠 Matchmaking
+
+Aplicativo para organizar campeonatos, criar chaveamentos e competir com amigos.
+
+`React Native` `Expo` `TypeScript`
+
+**In development**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🟢 Digital Lab
+
+Meu espaço para experimentar design, interações, animações e tecnologias web.
+
+`React` `TypeScript` `GSAP` `WebGL`
+
+[Explore the portfolio ↗](https://pddigitallab.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔵 FlowBoard
+
+Plataforma Full Stack para gerenciamento de projetos, tarefas e produtividade.
+
+`Next.js` `PostgreSQL` `Prisma`
+
+**In development**
+
+</td>
+</tr>
+</table>
+
+## ◈ My journey
+
+| Where | What | When |
+| :--- | :--- | :--- |
+| **Vicax** | Software Developer Jr. | 2025 — 2026 |
+| **NOVACAP** | IT Intern | 2024 — 2025 |
+| **CEUB** | React Teaching Assistant | 2024 |
+| **CEUB** | Digital Inclusion Project | 2023 |
+
+🎓 Ciência da Computação — CEUB · 2026
+
+## ◎ Beyond the code
+
+```typescript
+const pedro = {
+  interests: [
+    "Creative development",
+    "UI/UX design",
+    "Motion & interactions",
+    "Games & geek culture",
+    "Digital experiences"
+  ],
+
+  currentlyExploring: [
+    "Mobile development",
+    "AI-assisted development",
+    "Creative web technologies"
+  ],
+
+  mindset: "Build. Experiment. Break. Improve. Repeat."
+};
+```
 
 ---
 
 <div align="center">
-  <b>Good software. Good design. A little personality.</b><br/>
-  <sub>Transformando ideias em experiências digitais.</sub>
+
+**Good software. Good design. A little personality.**
+
+<sub>Made with curiosity and a few console.logs.</sub>
+
 </div>
