@@ -194,13 +194,3 @@ Gerenciamento de projetos, produtividade e colaboração.
 </div>
 
 ---
-
-<div align="center">
-
-### Build. Experiment. Evolve.
-
-**Good software. Good design. A little personality.**
-
-<sub>Designed & developed by PedroDelgo.</sub>
-
-</div>
