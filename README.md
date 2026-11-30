@@ -1,177 +1,205 @@
 
 <div align="center">
-  <img src="./assets/banner.png" alt="PedroDelgo — Desenvolvedor Full Stack" width="100%"/>
-  <br/>
-  <a href="https://pddigitallab.vercel.app"><img src="https://img.shields.io/badge/Portfolio-84265F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/></a>
-  <a href="https://www.linkedin.com/in/pedrodelgo/"><img src="https://img.shields.io/badge/LinkedIn-84265F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:pedrodelg.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-84265F?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+
+<img src="./assets/banner.png" width="100%" alt="PedroDelgo"/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-84265F?style=for-the-badge&logo=vercel&logoColor=white)](https://pddigitallab.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-84265F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrodelgo/)
+[![Email](https://img.shields.io/badge/Email-84265F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrodelg.dev@gmail.com)
+
 </div>
 
 ## ✳ Sobre mim
 
-**Desenvolvimento de software com um olhar para design.**
+<table>
+<tr>
+<td width="55%" valign="middle">
 
-Sou desenvolvedor Full Stack de Brasília, com experiência profissional em aplicações web, interfaces responsivas, APIs REST e produtos digitais.
+### Hey, I'm PedroDelgo!
 
-Gosto de trabalhar na interseção entre engenharia de software, design e criatividade, construindo soluções que combinam desempenho, usabilidade e identidade visual.
+Desenvolvedor Full Stack que gosta de transformar ideias em experiências digitais, combinando **código, design e criatividade.**
 
-📍 Brasília, Brasil  
-🎓 Ciência da Computação — CEUB · 2026
+- 📍 Brasília, Brasil
+- 🎓 Ciência da Computação — CEUB
+- 💻 Desenvolvimento Web & Mobile
+- ✳ Interfaces, animações e produtos digitais
 
-**Interesses profissionais**
+</td>
+<td width="45%" valign="middle">
 
-`Full Stack` `UI/UX` `Creative Coding` `Motion Design` `Mobile` `Inteligência Artificial`
+```typescript
+const pedro = {
+  role: "Full Stack Developer",
+  focus: ["Code", "Design"],
+  mindset: "Always curious",
+  building: "Matchmaking",
+  exploring: ["Mobile", "AI"],
+  motto: "Create & evolve"
+};
+```
+
+</td>
+</tr>
+</table>
 
 ## ↗ Projetos em destaque
 
-### Vem Comigo
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
 <a href="https://vemcomigo.vercel.app">
-  <img src="./assets/projects/vem-comigo.svg" width="420" alt="Vem Comigo"/>
+  <img src="./assets/projects/vem-comigo.svg" width="100%" alt="Vem Comigo"/>
 </a>
 
-Portal institucional voltado à convivência ética, à prevenção do bullying e à melhoria do clima escolar.
+**Vem Comigo**
 
-Atuação no desenvolvimento Front-end, UI/UX e gerenciamento do projeto.
+Tecnologia e educação para uma convivência escolar mais ética.
 
-`React` `TypeScript` `Tailwind CSS`
+`React` `TypeScript` `Tailwind`
 
-[Explorar projeto ↗](https://vemcomigo.vercel.app)
+[Live demo ↗](https://vemcomigo.vercel.app)
 
-### Matchmaking
+</td>
+<td width="50%" valign="top">
 
 <a href="https://github.com/PedroDelgo/matchmaking">
-  <img src="./assets/projects/matchmaking.svg" width="420" alt="Matchmaking"/>
+  <img src="./assets/projects/matchmaking.svg" width="100%" alt="Matchmaking"/>
 </a>
 
-Aplicativo mobile para criação de campeonatos, organização de chaveamentos, gerenciamento de participantes e acompanhamento de resultados.
+**Matchmaking**
+
+Crie campeonatos, organize chaveamentos e compita com amigos.
 
 `React Native` `Expo` `TypeScript`
 
-[Acessar repositório ↗](https://github.com/PedroDelgo/matchmaking)
+[Repositório ↗](https://github.com/PedroDelgo/matchmaking)
 
-### Digital Lab
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 <a href="https://pddigitallab.vercel.app">
-  <img src="./assets/projects/digital-lab.svg" width="420" alt="Digital Lab"/>
+  <img src="./assets/projects/digital-lab.svg" width="100%" alt="Digital Lab"/>
 </a>
 
-Meu portfólio pessoal e laboratório de experimentação visual, explorando desenvolvimento web, design, animações e tecnologias gráficas.
+**Digital Lab**
 
-`React` `TypeScript` `GSAP` `WebGL`
+Meu laboratório de design, código e experimentação visual.
 
-[Explorar portfólio ↗](https://pddigitallab.vercel.app) · [Repositório ↗](https://github.com/PedroDelgo/portfolio)
+`React` `GSAP` `WebGL`
 
-### FlowBoard
+[Live demo ↗](https://pddigitallab.vercel.app) · [Repositório ↗](https://github.com/PedroDelgo/portfolio)
 
-<img src="./assets/projects/flowboard.svg" width="420" alt="FlowBoard"/>
+</td>
+<td width="50%" valign="top">
 
-Plataforma Full Stack para gerenciamento de projetos e tarefas, com autenticação, quadro Kanban interativo, dashboards e persistência de dados.
+<img src="./assets/projects/flowboard.svg" width="100%" alt="FlowBoard"/>
 
-`Next.js` `TypeScript` `PostgreSQL` `Prisma`
+**FlowBoard**
 
-**Em desenvolvimento**
+Gerenciamento de projetos, produtividade e colaboração.
+
+`Next.js` `PostgreSQL` `Prisma`
+
+![Status](https://img.shields.io/badge/Em_desenvolvimento-84265F?style=flat-square)
+
+</td>
+</tr>
+</table>
 
 ## ◈ Experiência profissional
 
-### Vicax — Desenvolvedor de Software Júnior
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-![Full Stack](https://img.shields.io/badge/Full_Stack-84265F?style=flat-square)
-![Periodo](https://img.shields.io/badge/2025_—_2026-30363D?style=flat-square)
+### Vicax
 
-- Desenvolvimento e manutenção de aplicações web e PWAs.
-- Implementação de APIs REST e funcionalidades back-end.
-- Desenvolvimento de interfaces administrativas, dashboards, filtros e exportações.
-- Desenvolvimento de funcionalidades para aplicações mobile.
-- Integração entre sistemas e implementação de regras de negócio.
-- Participação em reuniões com stakeholders, planejamento e desenvolvimento em equipe.
+**Desenvolvedor de Software Júnior**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=svelte&theme=dark" width="48" alt="Svelte"/>
-  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" alt="TypeScript"/>
-  <img src="https://skillicons.dev/icons?i=nestjs&theme=dark" width="48" alt="NestJS"/>
-  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" alt="PostgreSQL"/>
-  <img src="https://skillicons.dev/icons?i=prisma&theme=dark" width="48" alt="Prisma"/>
-  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git"/>
-</p>
+<sub>2025 — 2026</sub>
 
-### NOVACAP — Estagiário de Tecnologia da Informação
+- Aplicações Web, PWA e Mobile
+- APIs REST e regras de negócio
+- Dashboards e sistemas administrativos
+- Desenvolvimento Full Stack
 
-![Infraestrutura](https://img.shields.io/badge/Infraestrutura_e_Suporte-84265F?style=flat-square)
-![Periodo](https://img.shields.io/badge/2024_—_2025-30363D?style=flat-square)
+<img src="https://skillicons.dev/icons?i=svelte,ts,nestjs,postgres,prisma&theme=dark" alt="Tecnologias Vicax"/>
 
-- Gerenciamento e configuração de máquinas virtuais utilizando Proxmox.
-- Suporte técnico e manutenção de ambientes de TI.
-- Documentação de processos e apoio às atividades de infraestrutura tecnológica.
+</td>
+<td width="50%" valign="top">
 
-### Experiência acadêmica
+### NOVACAP
 
-**Monitor de React — CEUB · 2024**
+**Estagiário de Tecnologia da Informação**
 
-Apoio ao ensino de HTML, CSS, JavaScript e React, preparação de atividades práticas e orientação de estudantes.
+<sub>2024 — 2025</sub>
 
-**Projeto de Inclusão Digital — CEUB · 2023**
+- Infraestrutura e suporte técnico
+- Virtualização com Proxmox
+- Gerenciamento de ambientes de TI
+- Documentação de processos
 
-Coordenação e monitoria de atividades de inclusão digital para pessoas idosas.
+<img src="https://skillicons.dev/icons?i=linux,windows&theme=dark" alt="Tecnologias NOVACAP"/>
 
-[Conheça minha trajetória profissional no LinkedIn ↗](https://www.linkedin.com/in/pedrodelgo/)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## ⌘ Tecnologias & ferramentas
+**CEUB — Monitor de React**
 
-### Front-end
+<sub>2024 · Ensino de desenvolvimento web</sub>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html&theme=dark" width="52" alt="HTML"/>
-  <img src="https://skillicons.dev/icons?i=css&theme=dark" width="52" alt="CSS"/>
-  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="52" alt="JavaScript"/>
-  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="52" alt="TypeScript"/>
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="52" alt="React"/>
-  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="52" alt="Next.js"/>
-  <img src="https://skillicons.dev/icons?i=svelte&theme=dark" width="52" alt="Svelte"/>
-  <img src="https://skillicons.dev/icons?i=angular&theme=dark" width="52" alt="Angular"/>
-  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="52" alt="Tailwind CSS"/>
-</p>
+</td>
+<td width="50%" valign="top">
 
-### Back-end & Banco de Dados
+**CEUB — Inclusão Digital**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="52" alt="Node.js"/>
-  <img src="https://skillicons.dev/icons?i=nestjs&theme=dark" width="52" alt="NestJS"/>
-  <img src="https://skillicons.dev/icons?i=go&theme=dark" width="52" alt="Go"/>
-  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="52" alt="Java"/>
-  <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="52" alt="Spring"/>
-  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="52" alt="PostgreSQL"/>
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="52" alt="MySQL"/>
-  <img src="https://skillicons.dev/icons?i=prisma&theme=dark" width="52" alt="Prisma"/>
-</p>
+<sub>2023 · Coordenação e monitoria</sub>
 
-### Mobile & Ferramentas
+</td>
+</tr>
+</table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="52" alt="React Native"/>
-  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="52" alt="Git"/>
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="52" alt="GitHub"/>
-  <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="52" alt="Docker"/>
-  <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="52" alt="Figma"/>
-  <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="52" alt="Vercel"/>
-  <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="52" alt="Postman"/>
-  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="52" alt="VS Code"/>
-  <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="52" alt="Linux"/>
-</p>
+## ⌘ My toolbox
 
-<sub>React Native · Expo · REST APIs · UI/UX · Scrum · Kanban · Desenvolvimento assistido por IA</sub>
+<div align="center">
+
+**Front-end & Mobile**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,svelte,angular,tailwind&theme=dark&perline=12" alt="Front-end"/>
+
+**Back-end & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,java,spring,postgres,mysql,prisma&theme=dark&perline=12" alt="Back-end"/>
+
+**Tools & Workflow**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,figma,vercel,postman,vscode,linux&theme=dark&perline=12" alt="Tools"/>
+
+</div>
+
+## ◎ Currently exploring
+
+<div align="center">
+
+![Creative Coding](https://img.shields.io/badge/Creative_Coding-84265F?style=for-the-badge)
+![Mobile Development](https://img.shields.io/badge/Mobile_Development-B56D9E?style=for-the-badge)
+![UI/UX](https://img.shields.io/badge/UI%2FUX-84265F?style=for-the-badge)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-B56D9E?style=for-the-badge)
+
+</div>
 
 ---
 
 <div align="center">
 
-### Good software. Good design. A little personality.
+### Build. Experiment. Evolve.
 
-Transformando ideias em experiências digitais.
-
-<a href="https://pddigitallab.vercel.app">
-  <img src="https://img.shields.io/badge/Explore_my_portfolio-84265F?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio"/>
-</a>
+**Good software. Good design. A little personality.**
 
 <sub>Designed & developed by PedroDelgo.</sub>
 
