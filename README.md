@@ -27,6 +27,26 @@
 </tr>
 </table>
 
+## Experiência profissional
+
+### Vicax — Desenvolvedor de Software Júnior
+<sub>2025–2026 · Desenvolvimento Full Stack</sub>
+
+- Desenvolvimento e manutenção de aplicações web e PWAs com **Svelte e TypeScript**.
+- Implementação de APIs REST e funcionalidades back-end com **NestJS, Prisma e PostgreSQL**.
+- Construção de painéis administrativos, dashboards, filtros, exportações e funcionalidades mobile.
+- Colaboração com equipes e stakeholders em planejamento, evolução de funcionalidades e entregas de software.
+
+### NOVACAP — Estagiário de TI
+<sub>2024–2025 · Infraestrutura e suporte</sub>
+
+- Gerenciamento e configuração de máquinas virtuais com **Proxmox**.
+- Suporte técnico, manutenção de ambientes de TI e documentação de processos.
+
+**Experiência acadêmica:** Monitoria de React (2024) · Projeto de Inclusão Digital (2023) — CEUB.
+
+[Conheça minha trajetória no LinkedIn ↗](https://www.linkedin.com/in/pedrodelgo/)
+
 ## Projetos em destaque
 
 
@@ -39,10 +59,10 @@
 <a href="https://vemcomigo.vercel.app">Explorar projeto ↗</a>
 </td>
 <td width="50%" valign="top">
-<img src="./assets/projects/matchmaking.svg" width="100%" alt="Matchmaking" /><br/>
+<a href="https://github.com/PedroDelgo/matchmaking"><img src="./assets/projects/matchmaking.svg" width="100%" alt="Matchmaking" /></a><br/>
 <b>Matchmaking</b> — Crie torneios, organize chaveamentos e compita com amigos.<br/>
 <code>React Native</code> <code>Expo</code> <code>TypeScript</code><br/>
-<sub>Em desenvolvimento</sub>
+<a href="https://github.com/PedroDelgo/matchmaking">Acessar repositório ↗</a> · <sub>Em desenvolvimento</sub>
 </td>
 </tr>
 <tr>
@@ -63,26 +83,18 @@
 
 ## Tecnologias & ferramentas
 
+**Front-end**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<table width="100%">
-  <tr>
-    <td width="32%" align="center"><b>Front-end</b><br/><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,angular,tailwind&perline=4&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Svelte, Angular e Tailwind" width="165" /></td>
-    <td width="34%" align="center"><b>Back-end &amp; Dados</b><br/><img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,java,spring,postgres,prisma&perline=4&theme=dark" alt="Node.js, NestJS, Go, Java, Spring, PostgreSQL e Prisma" width="165" /></td>
-    <td width="34%" align="center"><b>Ferramentas</b><br/><img src="https://skillicons.dev/icons?i=git,github,docker,figma,vercel,postman,vscode&perline=4&theme=dark" alt="Git, GitHub, Docker, Figma, Vercel, Postman e VS Code" width="165" /></td>
-  </tr>
-</table>
+**Back-end & dados**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Go](https://img.shields.io/badge/Go-007D9C?style=flat-square&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java-A84E00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-## Experiência profissional
+**Mobile**  
+![React Native](https://img.shields.io/badge/React_Native-087EA4?style=flat-square&logo=react&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-222222?style=flat-square&logo=expo&logoColor=white)
 
-**Vicax** · Desenvolvedor de Software Júnior · `2025–2026`  
-Desenvolvimento Full Stack de aplicações web e funcionalidades mobile, incluindo interfaces administrativas, integrações e dashboards.
+**Ferramentas**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-A259FF?style=flat-square&logo=figma&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-E65B25?style=flat-square&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-**NOVACAP** · Estagiário de TI · `2024–2025`  
-Suporte técnico, virtualização com Proxmox e documentação de infraestrutura.
-
-<sub>Experiência acadêmica: monitoria de React (2024) e projeto de Inclusão Digital (2023) no CEUB.</sub>
-
-[Mais sobre minha trajetória no LinkedIn ↗](https://www.linkedin.com/in/pedrodelgo/)
 
 ---
 
