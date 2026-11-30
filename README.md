@@ -39,59 +39,6 @@ Gosto de trabalhar na interseção entre engenharia de software, design e criati
 </tr>
 </table>
 
-## ◈ Experiência profissional
-
-### Vicax | Desenvolvedor de Software Júnior
-
-**2025 — 2026 · Desenvolvimento Full Stack**
-
-- Desenvolvimento e manutenção de aplicações web e PWAs utilizando Svelte e TypeScript.
-- Implementação de APIs REST e funcionalidades back-end com NestJS, Prisma e PostgreSQL.
-- Desenvolvimento de interfaces administrativas, dashboards, filtros, exportações e funcionalidades para aplicações mobile.
-- Integração entre sistemas, gerenciamento de dados e implementação de regras de negócio.
-- Participação em reuniões com stakeholders, planejamento de atividades e desenvolvimento em equipe.
-
-<img src="https://skillicons.dev/icons?i=svelte,ts,nestjs,postgres,prisma,git&theme=dark" alt="Tecnologias utilizadas na Vicax" />
-
-### NOVACAP | Estagiário de Tecnologia da Informação
-
-**2024 — 2025 · Infraestrutura e suporte**
-
-- Gerenciamento e configuração de máquinas virtuais utilizando Proxmox.
-- Suporte técnico e manutenção de ambientes de TI.
-- Documentação de processos e apoio às atividades de infraestrutura tecnológica.
-
-### Experiência acadêmica
-
-| Experiência | Instituição | Período |
-| :--- | :--- | :--- |
-| Monitoria de React e Desenvolvimento Web | CEUB | 2024 |
-| Coordenação e monitoria de Inclusão Digital | CEUB | 2023 |
-
-[Conheça minha trajetória profissional no LinkedIn ↗](https://www.linkedin.com/in/pedrodelgo/)
-
-## ⌘ Tecnologias & ferramentas
-
-### Front-end
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,svelte,angular,tailwind&theme=dark&perline=10" alt="Tecnologias Front-end" />
-</p>
-
-### Back-end & Banco de Dados
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,java,spring,postgres,mysql,prisma&theme=dark&perline=10" alt="Back-end e Banco de Dados" />
-</p>
-
-### Mobile & Ferramentas
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,git,github,docker,figma,vercel,postman,vscode,linux&theme=dark&perline=10" alt="Mobile e Ferramentas" />
-</p>
-
-<sub>React Native · Expo · REST APIs · UI/UX · Metodologias Ágeis · Desenvolvimento assistido por IA</sub>
-
 ## ↗ Projetos em destaque
 
 <table width="100%">
@@ -166,6 +113,59 @@ Autenticação, quadro Kanban interativo, dashboards e persistência de dados.
 </td>
 </tr>
 </table>
+
+## ◈ Experiência profissional
+
+### Vicax | Desenvolvedor de Software Júnior
+
+**2025 — 2026 · Desenvolvimento Full Stack**
+
+- Desenvolvimento e manutenção de aplicações web e PWAs utilizando Svelte e TypeScript.
+- Implementação de APIs REST e funcionalidades back-end com NestJS, Prisma e PostgreSQL.
+- Desenvolvimento de interfaces administrativas, dashboards, filtros, exportações e funcionalidades para aplicações mobile.
+- Integração entre sistemas, gerenciamento de dados e implementação de regras de negócio.
+- Participação em reuniões com stakeholders, planejamento de atividades e desenvolvimento em equipe.
+
+<img src="https://skillicons.dev/icons?i=svelte,ts,nestjs,postgres,prisma,git&theme=dark" alt="Tecnologias utilizadas na Vicax" />
+
+### NOVACAP | Estagiário de Tecnologia da Informação
+
+**2024 — 2025 · Infraestrutura e suporte**
+
+- Gerenciamento e configuração de máquinas virtuais utilizando Proxmox.
+- Suporte técnico e manutenção de ambientes de TI.
+- Documentação de processos e apoio às atividades de infraestrutura tecnológica.
+
+### Experiência acadêmica
+
+| Experiência | Instituição | Período |
+| :--- | :--- | :--- |
+| Monitoria de React e Desenvolvimento Web | CEUB | 2024 |
+| Coordenação e monitoria de Inclusão Digital | CEUB | 2023 |
+
+[Conheça minha trajetória profissional no LinkedIn ↗](https://www.linkedin.com/in/pedrodelgo/)
+
+## ⌘ Tecnologias & ferramentas
+
+### Front-end
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,svelte,angular,tailwind&theme=dark&perline=10" alt="Tecnologias Front-end" />
+</p>
+
+### Back-end & Banco de Dados
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,java,spring,postgres,mysql,prisma&theme=dark&perline=10" alt="Back-end e Banco de Dados" />
+</p>
+
+### Mobile & Ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,git,github,docker,figma,vercel,postman,vscode,linux&theme=dark&perline=10" alt="Mobile e Ferramentas" />
+</p>
+
+<sub>React Native · Expo · REST APIs · UI/UX · Metodologias Ágeis · Desenvolvimento assistido por IA</sub>
 
 ---
 
