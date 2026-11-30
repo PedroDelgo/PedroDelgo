@@ -1,175 +1,117 @@
+[README.md](https://github.com/user-attachments/files/35632236/README.md)
 
-# Hey, I'm PedroDelgo! ✳
 
-**Software Developer · Creative Developer · Full Stack**
-
-Turning ideas into digital experiences.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-242424?style=flat-square&logo=vercel&logoColor=white)](https://pddigitallab.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrodelgo/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:pedrodelg.dev@gmail.com)
+<div align="center">
+  <img src="./assets/banner.png" alt="PedroDelgo — Desenvolvedor Full Stack" width="100%" />
+  <br/><br/>
+  <a href="https://pddigitallab.vercel.app"><img src="https://img.shields.io/badge/Portfolio-84265F?style=flat-square&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://www.linkedin.com/in/pedrodelgo/"><img src="https://img.shields.io/badge/LinkedIn-84265F?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:pedrodelg.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-84265F?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+</div>
 
 ## ✳ A little about me
 
-<table>
-<tr>
-<td width="62%" valign="top">
+<img align="right" src="./assets/about-me.gif" width="37%" alt="Ilustração animada de Pedro programando ao entardecer" />
 
-Sou desenvolvedor de software de Brasília, apaixonado pela combinação entre **tecnologia, design e criatividade**.
+Olá! Sou desenvolvedor de software de Brasília, com foco em **Front-end, Full Stack e experiências digitais interativas**.
 
-- Desenvolvedor Front-end & Full Stack.
-- Concluindo Ciência da Computação no CEUB.
-- Explorando animações, interfaces e experiências interativas.
-- Desenvolvendo produtos e projetos autorais.
-- Experimentando novas tecnologias e ferramentas de IA.
-- Fã de jogos, JoJo e coisas visualmente interessantes.
+- 🎓 Concluindo Ciência da Computação no CEUB.
+- ✦ Gosto de transformar ideias em interfaces com personalidade.
+- ⌘ Exploro animações, UI/UX, aplicações mobile e IA.
+- 🎮 Fora do código: jogos, cultura geek e JoJo.
+- ↗ Sempre construindo ou experimentando alguma coisa nova.
 
-Acredito que software não precisa apenas funcionar. Ele também pode transmitir personalidade.
+**Good software. Good design. A little personality.**
 
-</td>
-<td width="38%" align="center">
-
-<br>
-
-### `pedro.config`
-
-<pre>
-{
-  creativity: true,
-  curiosity: Infinity,
-  coffee: optional,
-  bugs: unexpected,
-  sideProjects: many
-}
-</pre>
-
-**Always building something.**
-
-<br>
-
-<!-- Substituir este bloco pela futura arte:
-<img src="./assets/about-me.gif" width="100%" alt="Creative developer artwork"/>
--->
-
-</td>
-</tr>
-</table>
+<br clear="both" />
 
 ## ⌘ My toolbox
 
-<table>
-<tr>
-<td><b>Front-end</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,angular,tailwind&theme=dark" alt="Frontend"/>
-</td>
-</tr>
-<tr>
-<td><b>Back-end</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,java,spring,postgres,prisma&theme=dark" alt="Backend"/>
-</td>
-</tr>
-<tr>
-<td><b>Workflow</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=git,github,docker,figma,vercel,postman,vscode&theme=dark" alt="Tools"/>
-</td>
-</tr>
+<table width="100%">
+  <tr>
+    <td width="32%" align="center"><b>Front-end</b><br/><br/><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,angular,tailwind&perline=4&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Svelte, Angular e Tailwind" width="175" /></td>
+    <td width="34%" align="center"><b>Back-end &amp; Data</b><br/><br/><img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,java,spring,postgres,prisma&perline=4&theme=dark" alt="Node.js, NestJS, Go, Java, Spring, PostgreSQL e Prisma" width="175" /></td>
+    <td width="34%" align="center"><b>Tools &amp; Workflow</b><br/><br/><img src="https://skillicons.dev/icons?i=git,github,docker,figma,vercel,postman,vscode&perline=4&theme=dark" alt="Git, GitHub, Docker, Figma, Vercel, Postman e VS Code" width="175" /></td>
+  </tr>
 </table>
 
 ## ↗ Things I'm building
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
-
-### 🟣 Vem Comigo
-
-Portal institucional voltado à convivência ética e à prevenção do bullying.
-
-`React` `TypeScript` `Tailwind`
-
-[Explore the project ↗](https://vemcomigo.vercel.app)
-
+<a href="https://vemcomigo.vercel.app"><img src="./assets/projects/vem-comigo.svg" width="100%" alt="Vem Comigo" /></a><br/>
+<b>Vem Comigo</b> — Portal de convivência ética e prevenção ao bullying.<br/><br/>
+<code>React</code> <code>TypeScript</code> <code>Tailwind</code><br/><br/>
+<a href="https://vemcomigo.vercel.app">Explorar projeto ↗</a>
 </td>
 <td width="50%" valign="top">
-
-### 🟠 Matchmaking
-
-Aplicativo para organizar campeonatos, criar chaveamentos e competir com amigos.
-
-`React Native` `Expo` `TypeScript`
-
-**In development**
-
+<img src="./assets/projects/matchmaking.svg" width="100%" alt="Matchmaking" /><br/>
+<b>Matchmaking</b> — Crie torneios, organize chaveamentos e compita com amigos.<br/><br/>
+<code>React Native</code> <code>Expo</code> <code>TypeScript</code><br/><br/>
+<sub>● Em desenvolvimento</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🟢 Digital Lab
-
-Meu espaço para experimentar design, interações, animações e tecnologias web.
-
-`React` `TypeScript` `GSAP` `WebGL`
-
-[Explore the portfolio ↗](https://pddigitallab.vercel.app)
-
+<a href="https://pddigitallab.vercel.app"><img src="./assets/projects/digital-lab.svg" width="100%" alt="Digital Lab" /></a><br/>
+<b>Digital Lab</b> — Meu laboratório de design, animações e experiências web.<br/><br/>
+<code>React</code> <code>GSAP</code> <code>WebGL</code><br/><br/>
+<a href="https://pddigitallab.vercel.app">Explorar portfólio ↗</a>
 </td>
 <td width="50%" valign="top">
-
-### 🔵 FlowBoard
-
-Plataforma Full Stack para gerenciamento de projetos, tarefas e produtividade.
-
-`Next.js` `PostgreSQL` `Prisma`
-
-**In development**
-
+<img src="./assets/projects/flowboard.svg" width="100%" alt="FlowBoard" /><br/>
+<b>FlowBoard</b> — Plataforma Full Stack para projetos, tarefas e produtividade.<br/><br/>
+<code>Next.js</code> <code>PostgreSQL</code> <code>Prisma</code><br/><br/>
+<sub>● Em desenvolvimento</sub>
 </td>
 </tr>
 </table>
 
 ## ◈ My journey
 
-| Where | What | When |
-| :--- | :--- | :--- |
-| **Vicax** | Software Developer Jr. | 2025 — 2026 |
-| **NOVACAP** | IT Intern | 2024 — 2025 |
-| **CEUB** | React Teaching Assistant | 2024 |
-| **CEUB** | Digital Inclusion Project | 2023 |
-
-🎓 Ciência da Computação — CEUB · 2026
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<b>Experiência</b><br/><br/>
+<b>Vicax</b> · Desenvolvedor Jr. · 2025–2026<br/>
+<b>NOVACAP</b> · Estagiário de TI · 2024–2025<br/>
+<b>CEUB</b> · Monitor de React · 2024<br/>
+<b>CEUB</b> · Inclusão Digital · 2023
+</td>
+<td width="42%" valign="top">
+<b>Formação</b><br/><br/>
+Ciência da Computação<br/>
+Centro Universitário de Brasília — CEUB<br/>
+<sub>Conclusão prevista: 2026</sub>
+</td>
+</tr>
+</table>
 
 ## ◎ Beyond the code
 
-```typescript
-const pedro = {
-  interests: [
-    "Creative development",
-    "UI/UX design",
-    "Motion & interactions",
-    "Games & geek culture",
-    "Digital experiences"
-  ],
+<div align="center">
+  <img src="https://img.shields.io/badge/Games-F4E4F0?style=flat-square&logo=steam&logoColor=84265F" alt="Games" />
+  <img src="https://img.shields.io/badge/JoJo-F4E4F0?style=flat-square" alt="JoJo" />
+  <img src="https://img.shields.io/badge/Design-F4E4F0?style=flat-square&logo=figma&logoColor=84265F" alt="Design" />
+  <img src="https://img.shields.io/badge/Motion-F4E4F0?style=flat-square" alt="Motion" />
+  <img src="https://img.shields.io/badge/Creative%20Coding-F4E4F0?style=flat-square" alt="Creative Coding" />
+</div>
 
-  currentlyExploring: [
-    "Mobile development",
-    "AI-assisted development",
-    "Creative web technologies"
-  ],
+## ⌁ My GitHub playground
 
-  mindset: "Build. Experiment. Break. Improve. Repeat."
-};
-```
+<div align="center">
+  <!-- O workflow em .github/workflows/snake.yml gera estes arquivos na branch output. -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroDelgo/PedroDelgo/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PedroDelgo/PedroDelgo/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/PedroDelgo/PedroDelgo/output/github-snake.svg" alt="Animação das minhas contribuições do GitHub" width="100%" />
+  </picture>
+</div>
 
 ---
 
 <div align="center">
-
-**Good software. Good design. A little personality.**
-
-<sub>Made with curiosity and a few console.logs.</sub>
-
+  <b>Build. Experiment. Break. Improve. Repeat.</b><br/>
+  <sub>Made with curiosity and a few console.logs.</sub>
 </div>
