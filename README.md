@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35632385/README.md)
 <div align="center">
   <img src="./assets/banner.png" alt="PedroDelgo — Desenvolvedor Full Stack" width="100%" />
   <br/>
