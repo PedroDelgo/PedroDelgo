@@ -1,142 +1,175 @@
-<div align="center">
 
-# Pedro César Delgado
+# Hey, I'm PedroDelgo! ✳
 
-### Software Developer | Front-end & Full Stack
+**Software Developer · Creative Developer · Full Stack**
 
-Desenvolvimento web, interfaces interativas e experiências digitais.
+Turning ideas into digital experiences.
 
-📍 Brasília, Brasil
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-242424?style=flat-square&logo=vercel&logoColor=white)](https://pddigitallab.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrodelgo/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PedroDelgo)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:pedrodelg.dev@gmail.com)
 
-</div>
+## ✳ A little about me
 
----
+<table>
+<tr>
+<td width="62%" valign="top">
 
-## Sobre mim
+Sou desenvolvedor de software de Brasília, apaixonado pela combinação entre **tecnologia, design e criatividade**.
 
-Sou desenvolvedor de software com foco em **Front-end, aplicações Full Stack e experiências digitais interativas**.
+- Desenvolvedor Front-end & Full Stack.
+- Concluindo Ciência da Computação no CEUB.
+- Explorando animações, interfaces e experiências interativas.
+- Desenvolvendo produtos e projetos autorais.
+- Experimentando novas tecnologias e ferramentas de IA.
+- Fã de jogos, JoJo e coisas visualmente interessantes.
 
-Tenho experiência profissional no desenvolvimento de aplicações web, construção de interfaces responsivas, integração de APIs REST e implementação de funcionalidades utilizando tecnologias como **TypeScript, React, Svelte, NestJS e PostgreSQL**.
+Acredito que software não precisa apenas funcionar. Ele também pode transmitir personalidade.
 
-Gosto de trabalhar na interseção entre **engenharia de software e design**, desenvolvendo soluções que combinam organização, desempenho, usabilidade e identidade visual.
+</td>
+<td width="38%" align="center">
 
-Estou concluindo a graduação em **Ciência da Computação no Centro Universitário de Brasília (CEUB)**, com previsão de conclusão em 2026.
+<br>
 
-Atualmente, dedico parte do meu tempo ao desenvolvimento de produtos próprios, aprimoramento das minhas habilidades Full Stack e exploração de novas experiências para a web.
+### `pedro.config`
 
-## Tecnologias & Ferramentas
+<pre>
+{
+  creativity: true,
+  curiosity: Infinity,
+  coffee: optional,
+  bugs: unexpected,
+  sideProjects: many
+}
+</pre>
 
-**Front-end**
+**Always building something.**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<br>
 
-**Back-end & Banco de Dados**
+<!-- Substituir este bloco pela futura arte:
+<img src="./assets/about-me.gif" width="100%" alt="Creative developer artwork"/>
+-->
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+</td>
+</tr>
+</table>
 
-**Ferramentas & Workflow**
+## ⌘ My toolbox
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+<table>
+<tr>
+<td><b>Front-end</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,angular,tailwind&theme=dark" alt="Frontend"/>
+</td>
+</tr>
+<tr>
+<td><b>Back-end</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,java,spring,postgres,prisma&theme=dark" alt="Backend"/>
+</td>
+</tr>
+<tr>
+<td><b>Workflow</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,docker,figma,vercel,postman,vscode&theme=dark" alt="Tools"/>
+</td>
+</tr>
+</table>
 
-## Projetos em Destaque
+## ↗ Things I'm building
 
-### 01 / Vem Comigo — Portal Institucional
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Plataforma web desenvolvida para um projeto educacional voltado à convivência ética, à prevenção do bullying e à melhoria do clima escolar.
+### 🟣 Vem Comigo
 
-Atuei no desenvolvimento Front-end, UI/UX e gerenciamento do projeto, trabalhando na criação de uma experiência acessível, responsiva e interativa.
+Portal institucional voltado à convivência ética e à prevenção do bullying.
 
-**Stack:** React · TypeScript · Tailwind CSS
+`React` `TypeScript` `Tailwind`
 
-[Acessar projeto](https://vemcomigo.vercel.app)
+[Explore the project ↗](https://vemcomigo.vercel.app)
 
-### 02 / FlowBoard — Project Management Platform
+</td>
+<td width="50%" valign="top">
 
-Aplicação Full Stack de gerenciamento de projetos e tarefas, desenvolvida com foco em organização, produtividade e experiência de uso.
+### 🟠 Matchmaking
 
-O projeto reúne autenticação, gerenciamento de projetos, quadro Kanban interativo, persistência de dados e dashboard, com evolução para funcionalidades colaborativas.
+Aplicativo para organizar campeonatos, criar chaveamentos e competir com amigos.
 
-**Stack:** Next.js · TypeScript · PostgreSQL · Prisma
+`React Native` `Expo` `TypeScript`
 
-*Projeto em evolução.*
+**In development**
 
-### 03 / Digital Lab — Personal Portfolio
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Portfólio pessoal desenvolvido como uma experiência digital interativa, explorando a relação entre desenvolvimento web, design e tecnologias gráficas.
+### 🟢 Digital Lab
 
-O projeto utiliza animações avançadas, efeitos de partículas, interações com o cursor e transições baseadas em scroll para apresentar meus trabalhos de maneira mais expressiva.
+Meu espaço para experimentar design, interações, animações e tecnologias web.
 
-**Stack:** React · Next.js · TypeScript · Tailwind CSS · GSAP · WebGL
+`React` `TypeScript` `GSAP` `WebGL`
 
-[Repositório](https://github.com/PedroDelgo/portfolio)
+[Explore the portfolio ↗](https://pddigitallab.vercel.app)
 
-## Experiência Profissional
+</td>
+<td width="50%" valign="top">
 
-**Desenvolvedor Júnior | Vicax**  
-*2025 — 2026*
+### 🔵 FlowBoard
 
-- Desenvolvimento e manutenção de aplicações web com Svelte e TypeScript.
-- Implementação de funcionalidades Full Stack com NestJS, Prisma e PostgreSQL.
-- Desenvolvimento de interfaces administrativas, dashboards e recursos para aplicações mobile.
-- Participação em reuniões, planejamento e atividades de desenvolvimento em equipe.
+Plataforma Full Stack para gerenciamento de projetos, tarefas e produtividade.
 
-**Estagiário de TI | NOVACAP**  
-*2024 — 2025*
+`Next.js` `PostgreSQL` `Prisma`
 
-- Suporte técnico e manutenção de ambientes de TI.
-- Gerenciamento e configuração de máquinas virtuais utilizando Proxmox.
-- Documentação de processos e apoio às atividades de infraestrutura.
+**In development**
 
-**Monitor de React | CEUB**  
-*2024*
+</td>
+</tr>
+</table>
 
-- Apoio ao ensino de HTML, CSS, JavaScript e React.
-- Preparação de materiais e atividades práticas.
-- Orientação de estudantes durante o desenvolvimento de aplicações web.
+## ◈ My journey
 
-**Projeto de Inclusão Digital | CEUB**  
-*2023*
+| Where | What | When |
+| :--- | :--- | :--- |
+| **Vicax** | Software Developer Jr. | 2025 — 2026 |
+| **NOVACAP** | IT Intern | 2024 — 2025 |
+| **CEUB** | React Teaching Assistant | 2024 |
+| **CEUB** | Digital Inclusion Project | 2023 |
 
-- Participação na coordenação e monitoria de atividades de inclusão digital para pessoas idosas.
-- Ensino de ferramentas digitais e conceitos básicos de informática.
+🎓 Ciência da Computação — CEUB · 2026
 
-## Formação
+## ◎ Beyond the code
 
-**Bacharelado em Ciência da Computação**  
-Centro Universitário de Brasília — CEUB  
-*Conclusão prevista: 2026*
+```typescript
+const pedro = {
+  interests: [
+    "Creative development",
+    "UI/UX design",
+    "Motion & interactions",
+    "Games & geek culture",
+    "Digital experiences"
+  ],
 
-## Contato
+  currentlyExploring: [
+    "Mobile development",
+    "AI-assisted development",
+    "Creative web technologies"
+  ],
 
-Estou aberto a oportunidades de desenvolvimento de software, colaboração em projetos e troca de ideias sobre tecnologia e design.
-
-**LinkedIn:** [linkedin.com/in/pedrodelgo](https://www.linkedin.com/in/pedrodelgo/)  
-**E-mail:** [pedrodelg.dev@gmail.com](mailto:pedrodelg.dev@gmail.com)  
-**GitHub:** [github.com/PedroDelgo](https://github.com/PedroDelgo)
+  mindset: "Build. Experiment. Break. Improve. Repeat."
+};
+```
 
 ---
 
 <div align="center">
 
-<sub>Developing ideas into digital experiences.</sub>
+**Good software. Good design. A little personality.**
+
+<sub>Made with curiosity and a few console.logs.</sub>
 
 </div>
