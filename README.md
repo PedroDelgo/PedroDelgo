@@ -9,7 +9,7 @@
 
 </div>
 
-## ✳ Sobre mi
+## ✳ Sobre mim
 
 <table>
 <tr>
